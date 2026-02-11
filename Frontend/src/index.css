@@ -1,0 +1,63 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root{
+  height: 100%;
+  width: 100%;
+}
+
+html{
+  background-color: #121212;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.notes-wrapper{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-inline: 3rem;
+  padding-block: 2rem;
+}
+
+.note{
+  background-color: gray;
+  border-radius: 0.4rem;
+  max-width: 20rem;
+  padding: 0.8rem;
+  color: white;
+}
+
+.note p{
+  margin: 0.5rem 0;
+}
+
+.note-creation-form{
+  display: flex;
+  padding-inline: 3rem;
+  gap: 1rem;
+  padding-block: 1rem;
+}
+
+.note-creation-form input{
+  padding: 0.5rem;
+  border-radius: 0.4rem;
+  border: none;
+  outline: none;
+}
+
+button{
+  padding-inline: 1rem;
+  border-radius: 0.1rem;
+  border: none;
+  padding-block: 0.2rem;
+  margin-right: 0.3rem;
+}
+
+button:active{
+  scale: 0.95;
+}
